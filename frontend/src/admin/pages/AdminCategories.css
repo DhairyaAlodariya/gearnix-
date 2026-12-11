@@ -1,0 +1,35 @@
+/* Admin Categories - Page Styles */
+
+.cat-thumbnail {
+  width: 46px;
+  height: 46px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--abr);
+}
+
+.cat-name-cell {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--at);
+}
+
+.slug-cell {
+  font-size: 12px;
+  color: var(--atm);
+  font-family: 'Courier New', monospace;
+}
+
+.count-pill {
+  display: inline-block;
+  background: rgba(59,130,246,0.1);
+  color: #93c5fd;
+  padding: 3px 8px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.mt-2 { margin-top: 8px; }
+.me-2 { margin-right: 6px; }
+.text-end { text-align: right; }

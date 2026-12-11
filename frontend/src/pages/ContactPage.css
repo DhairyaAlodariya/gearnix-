@@ -1,0 +1,240 @@
+/* ============================================
+   CONTACT US PAGE - STYLES
+   ============================================ */
+
+.contact-page-main {
+  background: #0b0f19;
+  color: #f1f5f9;
+  min-height: 85vh;
+  padding-bottom: 70px;
+}
+
+.contact-hero-banner {
+  background: linear-gradient(180deg, #111827 0%, #0b0f19 100%);
+  padding: 50px 20px 40px;
+  border-bottom: 1px solid #1e293b;
+}
+
+.contact-hero-title {
+  font-size: 38px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.contact-hero-sub {
+  font-size: 16px;
+  color: #94a3b8;
+  max-width: 620px;
+  margin: 0 auto 20px;
+}
+
+.contact-breadcrumb {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.contact-breadcrumb a {
+  color: #94a3b8;
+  text-decoration: none;
+}
+
+.contact-breadcrumb a:hover {
+  color: #38bdf8;
+}
+
+.contact-breadcrumb .sep {
+  margin: 0 8px;
+}
+
+.contact-body-wrap {
+  padding-top: 40px;
+}
+
+/* Info Cards */
+.contact-info-card {
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  padding: 28px 22px;
+  text-align: center;
+  height: 100%;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.contact-info-card:hover {
+  transform: translateY(-4px);
+  border-color: #38bdf8;
+}
+
+.info-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(56, 189, 248, 0.1);
+  color: #38bdf8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  margin: 0 auto 18px;
+}
+
+.contact-info-card h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.contact-info-card p {
+  font-size: 14px;
+  color: #cbd5e1;
+  margin-bottom: 6px;
+}
+
+.contact-info-card a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.contact-info-card a:hover {
+  text-decoration: underline;
+}
+
+.info-sub {
+  display: block;
+  font-size: 12px;
+  color: #64748b;
+  margin-top: 10px;
+}
+
+/* Form Layout */
+.contact-form-layout {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+@media (max-width: 991px) {
+  .contact-form-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.contact-form-card {
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  padding: 32px;
+}
+
+.contact-form-card h2 {
+  font-size: 22px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.form-lead {
+  font-size: 14px;
+  color: #94a3b8;
+  margin-bottom: 24px;
+}
+
+.alert-message-success {
+  background: rgba(16, 185, 129, 0.15);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  color: #34d399;
+  border-radius: 8px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.field-label {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #94a3b8;
+  margin-bottom: 6px;
+}
+
+.contact-input {
+  width: 100%;
+  padding: 11px 14px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.contact-input:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.15);
+}
+
+.btn-send-message {
+  padding: 13px 30px;
+  background: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  transition: all 0.2s;
+}
+
+.btn-send-message:hover {
+  background: linear-gradient(135deg, #0369a1 0%, #1d4ed8 100%);
+  transform: translateY(-1px);
+}
+
+/* FAQ Sidebar */
+.contact-faq-card {
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  padding: 28px;
+}
+
+.contact-faq-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #1e293b;
+}
+
+.faq-item {
+  margin-bottom: 18px;
+}
+
+.faq-item:last-child {
+  margin-bottom: 0;
+}
+
+.faq-item h4 {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #38bdf8;
+  margin-bottom: 6px;
+}
+
+.faq-item p {
+  font-size: 13px;
+  color: #94a3b8;
+  line-height: 1.5;
+  margin: 0;
+}

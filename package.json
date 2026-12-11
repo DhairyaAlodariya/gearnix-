@@ -1,26 +1,20 @@
 {
-  "name": "gearnix",
+  "name": "gearnix-monorepo",
+  "version": "1.0.0",
   "private": true,
-  "version": "0.0.0",
-  "type": "module",
+  "description": "Gearnix Full-Stack Gaming E-Commerce Platform (React 19 + Vite + Express + MySQL)",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "lint": "oxlint",
-    "format": "prettier --write \"src/**/*.{jsx,js,css,json}\"",
-    "preview": "vite preview"
-  },
-  "dependencies": {
-    "bootstrap": "^5.3.2",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8"
+    "dev": "npm run dev:all",
+    "dev:all": "concurrently -n \"FRONTEND,BACKEND\" -c \"cyan.bold,magenta.bold\" \"npm run dev --prefix frontend\" \"npm run start --prefix backend\"",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "npm run start --prefix backend",
+    "build": "npm run build --prefix frontend",
+    "install:all": "npm install --prefix frontend && npm install --prefix backend",
+    "init-db": "npm run init-db --prefix backend",
+    "db:init": "npm run init-db --prefix backend",
+    "test": "node --test backend/tests/api.test.js"
   },
   "devDependencies": {
-    "@types/react": "^19.2.18",
-    "@types/react-dom": "^19.2.7",
-    "@vitejs/plugin-react": "^6.1.1",
-    "oxlint": "^1.81.0",
-    "prettier": "^3.9.9",
-    "vite": "^8.3.0"
+    "concurrently": "^9.2.5"
   }
 }

@@ -1,0 +1,34 @@
+/* Admin Blogs - Page Styles */
+
+.blog-thumb {
+  width: 50px;
+  height: 38px;
+  object-fit: cover;
+  border-radius: 5px;
+  border: 1px solid var(--abr);
+}
+
+.blog-title-cell {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--at);
+  max-width: 260px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.blog-cat-pill {
+  display: inline-block;
+  background: rgba(139,92,246,0.12);
+  color: #c4b5fd;
+  border-radius: 20px;
+  padding: 2px 8px;
+  font-size: 11.5px;
+  font-weight: 500;
+}
+
+.views-text { font-size: 12.5px; color: var(--atm); }
+
+.me-2 { margin-right: 6px; }
+.mt-2 { margin-top: 8px; }

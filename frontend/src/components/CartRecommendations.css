@@ -1,0 +1,90 @@
+/* Cart Recommendations Styles */
+.cart-recommendations {
+  padding: 80px 0;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.recommendations-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: #111;
+  margin-bottom: 40px;
+  text-align: left;
+  padding: 0 15px;
+}
+
+.recommendations-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  padding: 0 15px;
+}
+
+.recommendation-card {
+  text-align: center;
+}
+
+.recommendation-img-link {
+  display: block;
+  margin-bottom: 20px;
+}
+
+.recommendation-img-wrap {
+  width: 100%;
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.recommendation-img-wrap img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.recommendation-card:hover .recommendation-img-wrap img {
+  transform: scale(1.05);
+}
+
+.recommendation-name {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.recommendation-name a {
+  color: #111;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.recommendation-name a:hover {
+  color: #666;
+}
+
+.recommendation-price {
+  font-size: 14px;
+  color: #666;
+  font-weight: 600;
+}
+
+@media (max-width: 991px) {
+  .recommendations-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .recommendations-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .recommendations-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,156 @@
+/* Admin SubAdmins - Page Styles */
+
+/* Sub admin cards grid */
+.subadmins-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 14px;
+  margin-bottom: 0;
+}
+
+.subadmin-card {
+  background: var(--as);
+  border: 1px solid var(--abr);
+  border-radius: 8px;
+  padding: 18px;
+}
+
+.subadmin-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.subadmin-identity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sub-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--ap);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.sub-name { font-size: 14px; font-weight: 600; color: var(--at); }
+.sub-email { font-size: 11.5px; color: var(--atm); margin-top: 1px; }
+.sub-role {
+  font-size: 11px;
+  background: rgba(59,130,246,0.1);
+  color: #93c5fd;
+  padding: 2px 7px;
+  border-radius: 20px;
+  font-weight: 500;
+  margin-top: 4px;
+  display: inline-block;
+}
+
+.sub-card-actions { display: flex; gap: 6px; }
+
+/* Permissions table in card */
+.perm-section-title {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--atd);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.perm-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.perm-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 8px;
+  background: var(--ae);
+  border-radius: 5px;
+}
+
+.perm-module-name { font-size: 12px; color: var(--at); font-weight: 500; }
+
+.perm-badges { display: flex; gap: 3px; }
+
+.perm-badge {
+  font-size: 10px;
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-weight: 600;
+}
+.perm-badge.on  { background: rgba(16,185,129,0.15); color: #34d399; }
+.perm-badge.off { background: var(--ab); color: var(--atd); }
+
+/* Modal permission matrix */
+.permission-matrix {
+  border: 1px solid var(--abr);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.perm-matrix-header {
+  display: grid;
+  grid-template-columns: 1.5fr repeat(4, 1fr);
+  background: var(--ae);
+  padding: 7px 12px;
+  border-bottom: 1px solid var(--abr);
+}
+
+.perm-matrix-header span {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--atd);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  text-align: center;
+}
+.perm-matrix-header span:first-child { text-align: left; }
+
+.perm-matrix-row {
+  display: grid;
+  grid-template-columns: 1.5fr repeat(4, 1fr);
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--abr);
+  align-items: center;
+}
+.perm-matrix-row:last-child { border-bottom: none; }
+.perm-matrix-row:hover { background: rgba(255,255,255,0.02); }
+
+.perm-module-label { font-size: 12.5px; color: var(--at); font-weight: 500; }
+
+.perm-checkbox-cell { display: flex; justify-content: center; }
+
+.perm-checkbox-cell input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  accent-color: var(--ap);
+  cursor: pointer;
+}
+
+.subadmin-card-footer {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--abr);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.last-login-text { font-size: 11.5px; color: var(--atd); }
+
+.me-2 { margin-right: 6px; }
+.mt-2 { margin-top: 8px; }

@@ -1,0 +1,38 @@
+/* ============================================
+   ADMIN PRODUCTS - PAGE STYLES
+   ============================================ */
+
+.admin-products-page { }
+
+/* Product table specific */
+.prod-thumbnail {
+  width: 46px;
+  height: 46px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--abr);
+}
+
+.prod-name-wrap { display: flex; flex-direction: column; gap: 2px; }
+.prod-title-cell { font-size: 13px; font-weight: 600; color: var(--at); }
+.prod-id-cell { font-size: 11px; color: var(--atd); }
+
+.prod-cat-pill {
+  display: inline-block;
+  background: rgba(59,130,246,0.12);
+  color: #93c5fd;
+  border-radius: 20px;
+  padding: 3px 9px;
+  font-size: 11.5px;
+  font-weight: 500;
+}
+
+.prod-price-cell { display: flex; flex-direction: column; gap: 1px; }
+.curr-price { font-size: 13.5px; font-weight: 700; color: var(--at); }
+.comp-price { font-size: 11.5px; color: var(--atd); text-decoration: line-through; }
+
+.stock-count { font-size: 13px; color: var(--at); }
+.stock-count.critical { color: #f87171; font-weight: 600; }
+
+/* Filters */
+.me-2 { margin-right: 6px; }
